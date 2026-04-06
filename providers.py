@@ -13,6 +13,8 @@ Routing by MODEL_ID prefix:
     minimax/MiniMax-M2.7            → MiniMax (OpenAI-compatible)
     kimi/kimi-k2.5                  → Moonshot (OpenAI-compatible)
     grok/grok-4-1-fast-reasoning    → xAI (OpenAI-compatible)
+    local/qwen3-coder              → Self-hosted Qwen (OpenAI-compatible)
+    oss/openai/gpt-oss-120b        → Self-hosted OSS 120B (OpenAI-compatible)
     anthropic/claude-sonnet-4.6     → OpenRouter (default, slash = openrouter)
 """
 
@@ -50,6 +52,16 @@ PROVIDERS = {
         "base_url_env": "XAI_BASE_URL",
         "base_url_default": "https://api.x.ai/v1",
         "api_key_env": "XAI_API_KEY",
+    },
+    "local": {
+        "base_url_env": "LOCAL_BASE_URL",
+        "base_url_default": "http://100.86.0.125:8000/v1",
+        "api_key_env": "LOCAL_API_KEY",
+    },
+    "oss": {
+        "base_url_env": "OSS_BASE_URL",
+        "base_url_default": "http://100.86.2.63:8000/v1",
+        "api_key_env": "OSS_API_KEY",
     },
 }
 
