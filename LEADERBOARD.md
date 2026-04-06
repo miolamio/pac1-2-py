@@ -104,17 +104,6 @@ A theoretical best-of-both ensemble would score ~82%:
 | xAI (Grok) | Stable | None observed | Low — weak enforcement |
 | MiniMax | Stable | 0 on 40-task run | Low |
 | Local Qwen3 | Stable | N/A (self-hosted) | None |
-
-### Cost Comparison (estimated per 40-task run)
-
-| Model | Cost | Notes |
-|-------|------|-------|
-| Sonnet via OpenRouter | ~$2-4 | OpenRouter markup |
-| Sonnet via Anthropic | ~$1.5-3 | Direct pricing |
-| Grok 4.20 | ~$2-5 | Reasoning model pricing |
-| MiniMax M2.7 | ~$0.5-1 | Low per-token cost |
-| Qwen3-Coder-30B | $0 | Self-hosted, GPU electricity only |
-
 ## Competition Day Recommendation
 
 **Primary:** Claude Sonnet 4.6 via Anthropic Direct API
