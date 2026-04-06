@@ -13,7 +13,6 @@
 | 3 | MiniMax M2.7 | MiniMax Direct | 64.0% | 25 | 14 | 1 |
 | 4 | Qwen3-Coder-30B | Self-hosted | 61.5% | 24 | 15 | 1 |
 | 5 | Claude Sonnet 4.6 | Anthropic Direct | 67%* | 2/3 | 1 | 0 |
-| 6 | GPT-OSS-120B | Self-hosted | 0% | 0 | 2 | 0 |
 
 \* Smoke test only (3 tasks). Grok also smoke test only.
 
@@ -105,7 +104,6 @@ A theoretical best-of-both ensemble would score ~82%:
 | xAI (Grok) | Stable | None observed | Low — weak enforcement |
 | MiniMax | Stable | 0 on 40-task run | Low |
 | Local Qwen3 | Stable | N/A (self-hosted) | None |
-| Local OSS 120B | Broken (reasoning mode) | N/A | None |
 
 ### Cost Comparison (estimated per 40-task run)
 
